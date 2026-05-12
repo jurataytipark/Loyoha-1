@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: green;
+  color: white;
+}
+
+h3 {
+  margin-left: 20px;
+  display: inline-block;
+}
+
+.menu {
+  word-spacing: 10px; 
+  display: inline-block;
+  margin-left: 200px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+
+}
